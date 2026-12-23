@@ -4,7 +4,7 @@
 
 ## Hola, soy Miguel 👋
 
-Hago software para negocios: sistemas de venta, inventario y gestión que se usan todos los días en el mostrador, la cocina o la recepción. Trabajo en todo el producto, desde la base de datos hasta la app móvil y la web.
+Soy fundador de **Appontech Solutions**. Hago software para negocios: sistemas de venta, inventario y gestión que se usan todos los días en el mostrador, la cocina o la recepción. Trabajo en todo el producto, desde la base de datos hasta la app móvil y la web.
 
 ---
 
@@ -24,12 +24,12 @@ Hago software para negocios: sistemas de venta, inventario y gestión que se usa
 ### 🖼️ En imágenes
 
 <p align="center">
-  <img src="assets/movva-portada.jpg" alt="Logo de Movva Tech y mensaje principal" width="49%">
+  <img src="assets/appontech-portada.jpg" alt="Appontech Solutions: ingeniería aplicada a tu negocio" width="49%">
   <img src="assets/gruas.jpg" alt="Web de grúa para motos con cotizador sobre mapa de Bogotá" width="49%">
 </p>
 <p align="center">
-  <img src="assets/movva-core.jpg" alt="Movva Tech Core, sistema para gimnasios" width="49%">
-  <img src="assets/movva-gastrosync.jpg" alt="GastroSync Pro, sistema para restaurantes" width="49%">
+  <img src="assets/gimnasios.jpg" alt="Plataforma para gimnasios con app para socios" width="49%">
+  <img src="assets/gastrosync.jpg" alt="GastroSync Pro, sistema para restaurantes" width="49%">
 </p>
 
 ---
